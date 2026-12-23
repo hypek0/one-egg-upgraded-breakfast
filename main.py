@@ -1,4 +1,4 @@
-# A concise one-egg recipe poem with a playful finish.
+# A concise one-egg recipe poem with a playful finish. (revised)
 from pathlib import Path
 
 
